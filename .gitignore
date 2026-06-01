@@ -47,7 +47,10 @@ lerna-debug.log*
 .tmp
 
 # Mikro-orm related
-temp 
+temp
+
+# PGlite keepdb test data (one persisted dir per Jest worker)
+.pglite-test-*
 
 # Runtime data
 pids
