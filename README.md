@@ -3,19 +3,24 @@
 The purpose of this project is to learn how to work with [nestjs](https://nestjs.com) by creating a blog.
 
 Project features:
+
 - REST-API
 - Mikro-ORM
 - PostgresSQL DB running in Docker
-- Swagger API docs 
+- Swagger API docs
 
 ## Installation
 
+This project uses [pnpm](https://pnpm.io) as its package manager.
+
 Install dependencies
+
 ```sh
-$ npm install
+$ pnpm install
 ```
 
 Start the db
+
 ```sh
 docker compose up -d
 ```
@@ -24,26 +29,26 @@ docker compose up -d
 
 ```bash
 # development
-$ npm run start
+$ pnpm start
 
 # watch mode
-$ npm run start:dev
+$ pnpm start:dev
 
 # production mode
-$ npm run start:prod
+$ pnpm start:prod
 ```
 
 ## Test
 
 ```bash
 # unit tests
-$ npm run test
+$ pnpm test
 
 # e2e tests
-$ npm run test:e2e
+$ pnpm test:e2e
 
 # test coverage
-$ npm run test:cov
+$ pnpm test:cov
 ```
 
 ## Project creation
@@ -51,16 +56,19 @@ $ npm run test:cov
 This project was created using the nest cli by running following commands:
 
 Install nest cli
+
 ```sh
-npm install -g @nestjs/cli
+pnpm add -g @nestjs/cli
 ```
 
 Create new nest project
+
 ```sh
 nest new blog-nest
 ```
 
 Create module, controller and service
+
 ```sh
 nest generate module posts
 nest generate controller posts
@@ -75,14 +83,14 @@ nest generate service posts
   SyntaxError: Cannot use import statement outside a module
   ```
 
-- It is needed to run `npm run build` before running mikro-orm commands
+- It is needed to run `pnpm build` before running mikro-orm commands
 
 - Create first migration run with
-  `npx mikro-orm migration:create --initial`
+  `pnpm exec mikro-orm migration:create --initial`
 
 - Following migrations can be created with
-  `npm run mikro-orm -- migration:create`
-
+  `pnpm mikro-orm migration:create`
 
 ## Inspiration
+
 For inspiration and solving some issues in the project this repository was very usefull: https://github.com/mikro-orm/nestjs-realworld-example-app/blob/master/
