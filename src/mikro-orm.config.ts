@@ -1,6 +1,5 @@
 import { PostgreSqlDriver } from '@mikro-orm/postgresql';
 
-import { Options } from '@mikro-orm/core';
 import { Post } from './posts/post.entities';
 import { SqlHighlighter } from '@mikro-orm/sql-highlighter';
 import { TsMorphMetadataProvider } from '@mikro-orm/reflection';
