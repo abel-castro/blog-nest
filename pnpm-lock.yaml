@@ -63,9 +63,15 @@ importers:
         specifier: ^5.0.1
         version: 5.0.1(express@5.2.1)
     devDependencies:
+      '@electric-sql/pglite':
+        specifier: ^0.4.6
+        version: 0.4.6
       '@eslint/js':
         specifier: ^9.39.4
         version: 9.39.4
+      '@mikro-orm/pglite':
+        specifier: 7.1.3
+        version: 7.1.3(@mikro-orm/core@7.1.3)
       '@nestjs/cli':
         specifier: ^11.0.21
         version: 11.0.21(@types/node@20.19.41)(prettier@3.8.3)
@@ -325,6 +331,9 @@ packages:
   '@cspotcode/source-map-support@0.8.1':
     resolution: {integrity: sha512-IchNf6dN4tHoMFIn/7OE8LWZ19Y6q/67Bmf6vnGREv8RSbBVb9LPJxEcnwrcwX6ixSvaiGoomAUvu4YSxXrVgw==}
     engines: {node: '>=12'}
+
+  '@electric-sql/pglite@0.4.6':
+    resolution: {integrity: sha512-qmlmfN8UyKCee35qkV0r/MBp+Znl8FjBz7OpoglNvww3GJpw0/DLP0o1ZymvLNmcD5DTLOQdzKPtF8Hd3mdl1w==}
 
   '@emnapi/core@1.10.0':
     resolution: {integrity: sha512-yq6OkJ4p82CAfPl0u9mQebQHKPJkY7WrIuk205cTYnYe+k2Z8YBh11FrbRG/H6ihirqcacOgl2BIO8oyMQLeXw==}
@@ -703,6 +712,12 @@ packages:
       '@nestjs/common': ^11.0.5
       '@nestjs/core': ^11.0.5
       reflect-metadata: ^0.1.0 || ^0.2.0
+
+  '@mikro-orm/pglite@7.1.3':
+    resolution: {integrity: sha512-lwvdodGFgORgPjhLap3jnGze0OvKLS07jkKJTlfsrkZTZG4UkpoAeDpQgf9H2fgLU0PQca9Qe+Knd4DWdwjpkw==}
+    engines: {node: '>= 22.17.0'}
+    peerDependencies:
+      '@mikro-orm/core': 7.1.3
 
   '@mikro-orm/postgresql@7.1.3':
     resolution: {integrity: sha512-tvB0kgK4hBfyiUVm9SlC5uJTaQXmnTD/X4LFKh8xye4oP+pxLlmSkMWUM3C7o9gZkg9ERJlwvIDeIMqt1+RZsA==}
@@ -3489,6 +3504,8 @@ snapshots:
     dependencies:
       '@jridgewell/trace-mapping': 0.3.9
 
+  '@electric-sql/pglite@0.4.6': {}
+
   '@emnapi/core@1.10.0':
     dependencies:
       '@emnapi/wasi-threads': 1.2.1
@@ -3969,6 +3986,16 @@ snapshots:
       '@nestjs/common': 11.1.24(reflect-metadata@0.2.2)(rxjs@7.8.2)
       '@nestjs/core': 11.1.24(@nestjs/common@11.1.24(reflect-metadata@0.2.2)(rxjs@7.8.2))(@nestjs/platform-express@11.1.24)(reflect-metadata@0.2.2)(rxjs@7.8.2)
       reflect-metadata: 0.2.2
+
+  '@mikro-orm/pglite@7.1.3(@mikro-orm/core@7.1.3)':
+    dependencies:
+      '@electric-sql/pglite': 0.4.6
+      '@mikro-orm/core': 7.1.3
+      '@mikro-orm/sql': 7.1.3(@mikro-orm/core@7.1.3)
+      kysely: 0.29.2
+      postgres-array: 3.0.4
+      postgres-date: 2.1.0
+      postgres-interval: 4.0.2
 
   '@mikro-orm/postgresql@7.1.3(@mikro-orm/core@7.1.3)':
     dependencies:
